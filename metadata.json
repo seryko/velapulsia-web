@@ -1,0 +1,6 @@
+{
+  "name": "VELAPULSIA — Análisis técnico bursátil con IA y privacidad local",
+  "description": "Plataforma independiente de análisis técnico bursátil, gráficos de velas, mapas de calor, macroeconomía e inteligencia artificial con privacidad 100 % local.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

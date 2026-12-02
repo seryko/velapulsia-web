@@ -1,0 +1,35 @@
+================================================================================
+  DESCARGO DE RESPONSABILIDAD Y AVISO LEGAL — VELAPULSIA
+================================================================================
+
+VELAPULSIA · © 2026 VELAPULSIA by Sergio · Ingeniería de software financiero independiente · Todos los derechos reservados.
+
+Aviso legal: Esta aplicación tiene fines exclusivamente informativos y educativos. Los datos, gráficos e indicadores mostrados no constituyen asesoramiento financiero, recomendación de inversión ni invitación a comprar o vender activos. Su creador no está registrado ni supervisado por la CNMV. Invertir en los mercados financieros conlleva riesgo de pérdida total del capital.
+
+NO ES RECOMENDACIÓN: Indicadores como «Compra fuerte», «Venta fuerte» o «Vende ahora» no son recomendaciones de inversión; se basan únicamente en métricas matemáticas de diferentes patrones técnicos.
+
+La información, los análisis técnicos, los indicadores y las herramientas que ofrece esta aplicación tienen un carácter estrictamente informativo y divulgativo. Ningún contenido mostrado debe interpretarse como asesoramiento en materia de inversión, recomendación personalizada, oferta o solicitud de compra o venta de instrumentos financieros, conforme a la normativa del mercado de valores vigente.
+
+El desarrollador de esta aplicación no es una Empresa de Servicios de Inversión (ESI), no posee licencia de asesoramiento financiero y no se encuentra autorizado ni supervisado por la Comisión Nacional del Mercado de Valores (CNMV) ni por ningún otro organismo regulador.
+
+Los resultados pasados, las simulaciones y los patrones gráficos no garantizan rendimientos futuros. Los datos de mercado pueden presentar retrasos, inexactitudes o fallos técnicos ajenos al desarrollador. Cualquier decisión de inversión que tomes basándote en la información de esta herramienta es exclusivamente responsabilidad tuya. Antes de operar, valora tu situación financiera y consulta con un profesional autorizado.
+
+Esta aplicación puede contener enlaces promocionales o de afiliación hacia brókeres y plataformas externas. El desarrollador puede recibir una compensación económica si te registras a través de ellos, sin coste adicional para ti.
+
+1. Carácter estrictamente informativo y divulgativo
+La información, los análisis técnicos, los indicadores y las herramientas que ofrece esta aplicación tienen un carácter estrictamente informativo y divulgativo. Ningún contenido mostrado debe interpretarse como asesoramiento en materia de inversión, recomendación personalizada, oferta o solicitud de compra o venta de instrumentos financieros, conforme a la normativa del mercado de valores vigente.
+
+2. Ausencia de licencia y supervisión (CNMV)
+El desarrollador de esta aplicación no es una Empresa de Servicios de Inversión (ESI), no posee licencia de asesoramiento financiero y no se encuentra autorizado ni supervisado por la Comisión Nacional del Mercado de Valores (CNMV) ni por ningún otro organismo regulador. En la máxima medida permitida por la ley, queda exonerado de toda responsabilidad por:
+  - Decisiones de inversión o gestión patrimonial adoptadas por el usuario basándose total o parcialmente en los contenidos de VELAPULSIA.
+  - Retrasos, omisiones, caídas o inexactitudes en datos de mercado, noticias o fuentes de terceros.
+  - Lecturas automáticas de patrones o indicadores (como «Compra fuerte», «Venta fuerte» o «Vende ahora»), cálculos aproximados, alertas no entregadas o respuestas generadas por modelos de Inteligencia Artificial.
+
+3. Riesgos de mercado, simulaciones y responsabilidad exclusiva del usuario
+Los resultados pasados, las simulaciones y los patrones gráficos no garantizan rendimientos futuros. Los datos de mercado pueden presentar retrasos, inexactitudes o fallos técnicos ajenos al desarrollador. Cualquier decisión de inversión que tomes basándote en la información de esta herramienta es exclusivamente responsabilidad tuya. Antes de operar, valora tu situación financiera y consulta con un profesional autorizado.
+
+4. Enlaces promocionales, afiliación y aportaciones voluntarias
+Esta aplicación puede contener enlaces promocionales o de afiliación hacia brókeres y plataformas externas. El desarrollador puede recibir una compensación económica si te registras a través de ellos, sin coste adicional para ti. Asimismo, las aportaciones voluntarias son no reembolsables para el mantenimiento del proyecto y no generan relación de asesoramiento financiero.
+
+5. Aceptación de los términos
+Al acceder, instalar o utilizar VELAPULSIA confirmas haber leído, comprendido y aceptado íntegramente este Descargo de responsabilidad y aviso legal, asumiendo la responsabilidad exclusiva sobre tus decisiones financieras.
