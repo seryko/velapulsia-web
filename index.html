@@ -1,12 +1,6 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MNCPVGZK"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-</script>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>VELAPULSIA — Análisis técnico bursátil con IA y privacidad local</title>
@@ -266,12 +260,119 @@
       transform: scale(1.022);
     }
 
+    .top-banner-center {
+      position: absolute;
+      inset: 0;
+      z-index: 2;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 12px 24px;
+      background: linear-gradient(
+        90deg,
+        transparent 0%,
+        transparent 17%,
+        rgba(8, 16, 28, 0.96) 23%,
+        rgba(9, 18, 32, 0.985) 50%,
+        rgba(8, 16, 28, 0.96) 77%,
+        transparent 83%,
+        transparent 100%
+      );
+      pointer-events: none;
+    }
+
+    .top-banner-lockup {
+      display: flex;
+      align-items: center;
+      gap: clamp(14px, 1.8vw, 24px);
+      padding: clamp(10px, 1.2vw, 16px) clamp(18px, 2.2vw, 28px);
+      border-top: 1px solid rgba(16, 185, 129, 0.36);
+      border-bottom: 1px solid rgba(16, 185, 129, 0.24);
+      max-width: min(760px, 92vw);
+    }
+
+    .top-banner-icon {
+      width: clamp(46px, 5vw, 72px);
+      height: clamp(46px, 5vw, 72px);
+      flex-shrink: 0;
+      filter: drop-shadow(0 0 18px rgba(16, 185, 129, 0.22));
+    }
+
+    .top-banner-copy {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      min-width: 0;
+    }
+
+    .top-banner-eyebrow {
+      font-size: clamp(0.6rem, 0.72vw, 0.72rem);
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #34d399;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .top-banner-wordmark {
+      font-size: clamp(1.35rem, 2.65vw, 2.35rem);
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      line-height: 1.02;
+      color: #f8fafc;
+    }
+
+    .top-banner-wordmark span {
+      color: #34d399;
+    }
+
+    .top-banner-tagline {
+      font-size: clamp(0.7rem, 0.9vw, 0.85rem);
+      color: #cbd5e1;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .top-banner-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+      margin-top: 3px;
+    }
+
+    .top-banner-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 3px 11px;
+      border-radius: 6px;
+      border: 1px solid rgba(16, 185, 129, 0.52);
+      background: rgba(16, 185, 129, 0.12);
+      color: #ecfdf5;
+      font-family: var(--font-mono);
+      font-size: clamp(0.68rem, 0.82vw, 0.78rem);
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      white-space: nowrap;
+    }
+
+    .top-banner-local {
+      font-size: clamp(0.66rem, 0.78vw, 0.74rem);
+      color: #94a3b8;
+      white-space: nowrap;
+    }
+
     .top-banner-sheen {
       position: absolute;
       inset: 0;
+      z-index: 2;
       pointer-events: none;
       background:
-        linear-gradient(110deg, transparent 20%, rgba(16, 185, 129, 0.09) 48%, rgba(96, 165, 250, 0.06) 54%, transparent 78%),
+        linear-gradient(110deg, transparent 20%, rgba(16, 185, 129, 0.08) 48%, rgba(96, 165, 250, 0.05) 54%, transparent 78%),
         linear-gradient(to bottom, rgba(6, 10, 19, 0.05) 60%, rgba(6, 10, 19, 0.42) 100%);
       background-size: 220% 100%, 100% 100%;
       animation: bannerSheen 11s ease-in-out infinite;
@@ -933,18 +1034,26 @@
       font-size: 0.9375rem;
     }
 
-    .hero-meta {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 10px;
+    .hero-trust-bar {
+      display: inline-flex;
+      align-items: flex-start;
+      gap: 9px;
+      padding: 10px 14px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--emerald-border);
+      background: var(--emerald-soft);
       font-size: 0.8125rem;
-      color: var(--text-muted);
+      line-height: 1.48;
+      color: var(--text-secondary);
+      max-width: 60ch;
     }
 
-    .hero-meta .sep {
-      color: var(--border-strong);
-      user-select: none;
+    .hero-trust-icon {
+      width: 17px;
+      height: 17px;
+      flex-shrink: 0;
+      color: var(--emerald-text);
+      margin-top: 1px;
     }
 
     /* Interactive Terminal Mockup */
@@ -959,8 +1068,8 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 12px;
-      padding: 12px 16px;
+      gap: 10px;
+      padding: 10px 14px;
       background: var(--bg-chrome);
       border-bottom: 1px solid var(--border-subtle);
     }
@@ -969,6 +1078,7 @@
       display: flex;
       align-items: center;
       gap: 6px;
+      flex-shrink: 0;
     }
 
     .terminal-dot {
@@ -979,16 +1089,54 @@
     }
 
     .terminal-address {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
       font-family: var(--font-mono);
-      font-size: 0.75rem;
+      font-size: 0.74rem;
+      font-weight: 500;
       color: var(--text-secondary);
       letter-spacing: 0.02em;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .terminal-address-lock {
+      width: 12px;
+      height: 12px;
+      flex-shrink: 0;
+      color: var(--emerald-text);
+    }
+
+    .terminal-expand-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      min-height: 28px;
+      padding: 4px 10px;
+      border-radius: 6px;
+      border: 1px solid var(--border-subtle);
+      background: var(--bg-surface);
+      color: var(--text-secondary);
+      font-size: 0.72rem;
+      font-weight: 600;
+      white-space: nowrap;
+      flex-shrink: 0;
+      transition: border-color 150ms var(--ease-out), color 150ms var(--ease-out), background-color 150ms var(--ease-out);
+    }
+
+    .terminal-expand-btn:hover {
+      border-color: var(--emerald-border);
+      background: var(--emerald-soft);
+      color: var(--emerald-text);
     }
 
     .terminal-timeframe {
       font-family: var(--font-mono);
-      font-size: 0.75rem;
+      font-size: 0.7rem;
       color: var(--text-muted);
+      margin-right: 4px;
     }
 
     .terminal-toolbar {
@@ -1013,6 +1161,9 @@
     }
 
     .ticker-tab {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
       min-height: 32px;
       padding: 5px 11px;
       border-radius: 5px;
@@ -1020,15 +1171,17 @@
       font-size: 0.75rem;
       font-weight: 600;
       color: var(--text-secondary);
+      text-decoration: none;
       white-space: nowrap;
-      transition: background-color 150ms var(--ease-out), color 150ms var(--ease-out);
+      transition: background-color 150ms var(--ease-out), color 150ms var(--ease-out), box-shadow 150ms var(--ease-out);
     }
 
     .ticker-tab:hover {
       color: var(--text-primary);
+      background: var(--bg-surface);
     }
 
-    .ticker-tab[aria-selected="true"] {
+    .ticker-tab[aria-current="true"] {
       background: var(--bg-surface-elevated);
       color: var(--text-primary);
       box-shadow: inset 0 0 0 1px var(--border-strong);
@@ -2380,12 +2533,32 @@
       }
 
       .top-banner {
-        height: clamp(108px, 23vw, 152px);
+        height: clamp(118px, 24vw, 158px);
+      }
+
+      .top-banner-center {
+        background: linear-gradient(
+          90deg,
+          rgba(8, 16, 28, 0.72) 0%,
+          rgba(8, 16, 28, 0.97) 14%,
+          rgba(9, 18, 32, 0.985) 50%,
+          rgba(8, 16, 28, 0.97) 86%,
+          rgba(8, 16, 28, 0.72) 100%
+        );
+      }
+
+      .top-banner-tagline,
+      .top-banner-local {
+        display: none;
       }
     }
 
     @media (max-width: 520px) {
       .nav-lang-desktop {
+        display: none;
+      }
+
+      .terminal-dots {
         display: none;
       }
     }
@@ -2438,10 +2611,32 @@
   <div class="top-banner" id="topBanner" role="region" aria-label="Banner de VELAPULSIA">
     <img
       src="/assets/aistudio/VELAPULSIA-banner-youtube-2048x1152_69b281a9.png"
-      alt="VELAPULSIA — Plataforma independiente de análisis bursátil"
+      alt="VELAPULSIA — Terminal Web de análisis bursátil"
       class="top-banner-img"
       referrerpolicy="no-referrer"
     />
+    <div class="top-banner-center">
+      <div class="top-banner-lockup">
+        <svg class="top-banner-icon" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+          <rect x="2" y="2" width="60" height="60" rx="14" fill="#0b1322" stroke="#10b981" stroke-width="2.5" />
+          <line x1="19" y1="15" x2="19" y2="49" stroke="#10b981" stroke-width="3.2" stroke-linecap="round" />
+          <rect x="14.5" y="24" width="9" height="17" rx="3" fill="#10b981" />
+          <line x1="32" y1="12" x2="32" y2="47" stroke="#ef4444" stroke-width="3.2" stroke-linecap="round" />
+          <rect x="27.5" y="19" width="9" height="20" rx="3" fill="#ef4444" />
+          <line x1="45" y1="13" x2="45" y2="45" stroke="#10b981" stroke-width="3.2" stroke-linecap="round" />
+          <rect x="40.5" y="19" width="9" height="18" rx="3" fill="#10b981" />
+        </svg>
+        <div class="top-banner-copy">
+          <span class="top-banner-eyebrow" data-i18n="banner.eyebrow">PLATAFORMA INDEPENDIENTE DE ANÁLISIS BURSÁTIL</span>
+          <span class="top-banner-wordmark">VELA<span>PULSIA</span></span>
+          <span class="top-banner-tagline" data-i18n="banner.tagline">Acciones · ETFs · Bonos y Tesoro · Calendario Macro · IA</span>
+          <div class="top-banner-meta">
+            <span class="top-banner-badge" data-i18n="banner.badge">VELAPULSIA · Terminal Web</span>
+            <span class="top-banner-local" data-i18n="banner.local">Privacidad 100 % local · ES / EN / FR</span>
+          </div>
+        </div>
+      </div>
+    </div>
     <div class="top-banner-sheen" aria-hidden="true"></div>
     <button type="button" class="banner-toggle-btn" id="hideBannerBtn" aria-controls="topBanner" aria-expanded="true">
       <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -2511,10 +2706,10 @@
         </a>
 
         <a href="https://velapulsia.onrender.com/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-nav nav-cta-desktop">
-          <span data-i18n="nav.openApp">Abrir App</span>
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M7 17L17 7" />
-            <path d="M8 7h9v9" />
+          <span data-i18n="nav.openApp">Entrar a la Web</span>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M5 12h14" />
+            <path d="m12 5 7 7-7 7" />
           </svg>
         </a>
 
@@ -2585,8 +2780,12 @@
         </svg>
         <span data-i18n="nav.support">Apoya este proyecto</span>
       </a>
-      <a href="https://velapulsia.onrender.com/" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="width: 100%;" data-i18n="nav.openAppMobile">
-        Abrir App en velapulsia.onrender.com
+      <a href="https://velapulsia.onrender.com/" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="width: 100%;">
+        <span data-i18n="nav.openAppMobile">Entrar a la Web</span>
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M5 12h14" />
+          <path d="m12 5 7 7-7 7" />
+        </svg>
       </a>
     </div>
   </div>
@@ -2606,21 +2805,21 @@
 
           <div class="hero-ctas">
             <a href="https://velapulsia.onrender.com/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
-              <span data-i18n="hero.ctaPrimary">Lanzar VelaPulsia</span>
+              <span data-i18n="hero.ctaPrimary">Iniciar análisis en el navegador</span>
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M7 17L17 7" />
-                <path d="M8 7h9v9" />
+                <path d="M5 12h14" />
+                <path d="m12 5 7 7-7 7" />
               </svg>
             </a>
             <a href="#guia-rapida" class="btn btn-secondary" data-i18n="hero.ctaSecondary">Ver cómo funciona</a>
           </div>
 
-          <div class="hero-meta" aria-label="Resumen de capacidades clave">
-            <span data-i18n="hero.meta1">Sin registro obligatorio</span>
-            <span class="sep" aria-hidden="true">·</span>
-            <span data-i18n="hero.meta2">Claves y carteras en localStorage</span>
-            <span class="sep" aria-hidden="true">·</span>
-            <span data-i18n="hero.meta3">6 proveedores de IA + Ollama local</span>
+          <div class="hero-trust-bar" role="note" aria-label="Garantías de seguridad y acceso en navegador">
+            <svg class="hero-trust-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" />
+              <path d="m9 12 2 2 4-4" />
+            </svg>
+            <span data-i18n="hero.trustBar">Funciona 100 % en tu navegador · Sin descargas ni instalación · Sin claves bancarias ni registro obligatorio</span>
           </div>
         </div>
 
@@ -2632,16 +2831,36 @@
               <span class="terminal-dot"></span>
               <span class="terminal-dot"></span>
             </div>
-            <span class="terminal-address">velapulsia.onrender.com</span>
-            <span class="terminal-timeframe" data-i18n="hero.timeframe">Velas 1D · ATR(14)</span>
+            <span class="terminal-address">
+              <svg class="terminal-address-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect width="18" height="11" x="3" y="11" rx="2" ry="2" />
+                <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+              </svg>
+              <span data-i18n="hero.terminalAddress">VELAPULSIA · Terminal Web</span>
+            </span>
+            <a
+              href="https://velapulsia.onrender.com/activo/NVDA"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="terminal-expand-btn"
+              id="heroFullChartBtn"
+            >
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="15 3 21 3 21 9" />
+                <polyline points="9 21 3 21 3 15" />
+                <line x1="21" x2="14" y1="3" y2="10" />
+                <line x1="3" x2="10" y1="21" y2="14" />
+              </svg>
+              <span data-i18n="hero.openFullChart">Abrir gráfico completo</span>
+            </a>
           </div>
 
           <div class="terminal-toolbar">
-            <div class="ticker-tabs" role="tablist" aria-label="Seleccionar activo de demostración">
-              <button type="button" class="ticker-tab" role="tab" aria-selected="true" data-symbol="NVDA">NVDA</button>
-              <button type="button" class="ticker-tab" role="tab" aria-selected="false" data-symbol="MSFT">MSFT</button>
-              <button type="button" class="ticker-tab" role="tab" aria-selected="false" data-symbol="BTC">BTC-USD</button>
-              <button type="button" class="ticker-tab" role="tab" aria-selected="false" data-symbol="TNX">^TNX</button>
+            <div class="ticker-tabs" role="navigation" aria-label="Abrir gráfico de cada activo en el terminal web">
+              <a href="https://velapulsia.onrender.com/activo/NVDA" target="_blank" rel="noopener noreferrer" class="ticker-tab" aria-current="true" data-symbol="NVDA">NVDA</a>
+              <a href="https://velapulsia.onrender.com/activo/MSFT" target="_blank" rel="noopener noreferrer" class="ticker-tab" aria-current="false" data-symbol="MSFT">MSFT</a>
+              <a href="https://velapulsia.onrender.com/activo/BTC-USD" target="_blank" rel="noopener noreferrer" class="ticker-tab" aria-current="false" data-symbol="BTC">BTC-USD</a>
+              <a href="https://velapulsia.onrender.com/activo/%5ETNX" target="_blank" rel="noopener noreferrer" class="ticker-tab" aria-current="false" data-symbol="TNX">^TNX</a>
             </div>
             <div class="terminal-quote">
               <span class="quote-price tabular" id="heroPrice">152.55 USD</span>
@@ -2652,10 +2871,11 @@
           <div class="terminal-body">
             <div class="chart-header">
               <span class="chart-asset-name" id="heroAssetName">NVIDIA Corp. · NASDAQ</span>
-              <div class="chart-overlays" aria-hidden="true">
-                <span class="ov-sma20">SMA20</span>
-                <span class="ov-sma50">SMA50</span>
-                <span class="ov-vwap">VWAP</span>
+              <div class="chart-overlays">
+                <span class="terminal-timeframe" data-i18n="hero.timeframe">Velas 1D · ATR(14)</span>
+                <span class="ov-sma20" aria-hidden="true">SMA20</span>
+                <span class="ov-sma50" aria-hidden="true">SMA50</span>
+                <span class="ov-vwap" aria-hidden="true">VWAP</span>
               </div>
             </div>
 
@@ -2870,33 +3090,34 @@
       <div class="container">
         <div class="privacy-box reveal">
           <div>
-            <p class="section-eyebrow" data-i18n="privacy.eyebrow">Arquitectura de privacidad local</p>
-            <h2 class="section-title" data-i18n="privacy.title">Privacidad 100 % local: tus claves y tus carteras nunca salen de tu navegador</h2>
+            <p class="section-eyebrow" data-i18n="privacy.eyebrow">Transparencia técnica y privacidad</p>
+            <h2 class="section-title" data-i18n="privacy.title">¿Por qué es seguro usar VELAPULSIA?</h2>
             <p class="section-lead" data-i18n="privacy.lead">
-              VELAPULSIA está diseñada desde cero para operar sin almacenar datos personales, credenciales ni posiciones financieras en servidores externos.
+              VELAPULSIA funciona íntegramente en tu navegador con arquitectura 100 % local: sin descargas, sin credenciales bancarias y sin almacenar tus datos personales en servidores externos.
             </p>
 
             <ul class="privacy-points">
               <li class="privacy-point">
-                <svg class="privacy-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
-                  <path d="m9 12 2 2 4-4" />
+                <svg class="privacy-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect width="20" height="14" x="2" y="3" rx="2" />
+                  <path d="M8 21h8" />
+                  <path d="M12 17v4" />
                 </svg>
-                <span data-i18n-html="privacy.p1"><strong>Almacenamiento exclusivo en localStorage:</strong> tu clave API de IA, tus listas de seguimiento, carteras y reglas condicionales permanecen únicamente en tu propio navegador.</span>
+                <span data-i18n-html="privacy.p1"><strong>Ejecución en navegador:</strong> No descarga ningún programa en tu PC o móvil.</span>
               </li>
               <li class="privacy-point">
-                <svg class="privacy-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                <svg class="privacy-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" />
                   <path d="m9 12 2 2 4-4" />
                 </svg>
-                <span data-i18n-html="privacy.p2"><strong>Sin contraseñas de bróker:</strong> en el módulo Mi Bróker puedes pegar capturas de pantalla para valorar tus fondos y acciones; la imagen se procesa al instante y se descarta sin bases de datos remotas.</span>
+                <span data-i18n-html="privacy.p2"><strong>Sin conexión bancaria:</strong> Nunca pide usuarios ni contraseñas de tu banco o bróker.</span>
               </li>
               <li class="privacy-point">
-                <svg class="privacy-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
-                  <path d="m9 12 2 2 4-4" />
+                <svg class="privacy-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect width="18" height="11" x="3" y="11" rx="2" ry="2" />
+                  <path d="M7 11V7a5 5 0 0 1 10 0v4" />
                 </svg>
-                <span data-i18n-html="privacy.p3"><strong>Compatible con modelos 100 % offline vía Ollama:</strong> ejecuta el análisis técnico asistido directamente en tu equipo si deseas aislamiento total.</span>
+                <span data-i18n-html="privacy.p3"><strong>Datos locales:</strong> Tus listas y configuraciones se guardan únicamente en la memoria local de tu propio navegador.</span>
               </li>
             </ul>
           </div>
@@ -2964,7 +3185,7 @@
             <div class="step-index">01</div>
             <h3 class="step-title" data-i18n="quickstart.s1Title">Accede a la plataforma web</h3>
             <p class="step-desc" data-i18n-html="quickstart.s1Desc">
-              Entra directamente en <span class="step-code">velapulsia.onrender.com</span> desde cualquier navegador moderno, sin registros previos ni instalaciones.
+              Entra directamente en <span class="step-code">VELAPULSIA · Terminal Web</span> desde cualquier navegador moderno, sin registros previos ni instalaciones.
             </p>
           </article>
 
@@ -2990,10 +3211,10 @@
             ¿Quieres probar primero sin configurar ninguna clave? VELAPULSIA incluye acceso web gratuito con gráficos en tiempo real, mapas de calor, calendario macro y cuota básica diaria de IA.
           </p>
           <a href="https://velapulsia.onrender.com/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
-            <span data-i18n="quickstart.ctaBtn">Abrir VELAPULSIA ahora</span>
+            <span data-i18n="quickstart.ctaBtn">Iniciar análisis en el navegador</span>
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M7 17L17 7" />
-              <path d="M8 7h9v9" />
+              <path d="M5 12h14" />
+              <path d="m12 5 7 7-7 7" />
             </svg>
           </a>
         </div>
@@ -3063,7 +3284,7 @@
                 </svg>
                 <strong id="fallbackTitle" style="color: var(--text-primary); font-size: 1rem;">Bolsa en Vivo — VELAPULSIA</strong>
                 <span style="color: var(--text-secondary); font-size: 0.85rem; max-width: 40ch;" data-i18n="whatsnew.fallbackNote">
-                  Abre la aplicación en vivo en velapulsia.onrender.com para explorar este módulo con datos actualizados.
+                  Abre VELAPULSIA · Terminal Web en tu navegador para explorar este módulo con datos actualizados.
                 </span>
               </div>
             </div>
@@ -3084,7 +3305,7 @@
             </div>
 
             <a href="https://velapulsia.onrender.com/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" style="width: 100%;" data-i18n="whatsnew.tryModule">
-              Probar este módulo en la app
+              Probar este módulo en el navegador
             </a>
           </div>
         </div>
@@ -3243,7 +3464,7 @@
           <a href="#novedades" class="footer-link" data-i18n="nav.whatsnew">Novedades</a>
           <a href="#aviso-legal" class="footer-link" data-i18n="nav.legal">Aviso Legal</a>
           <a href="https://velapulsia.onrender.com/" target="_blank" rel="noopener noreferrer" class="footer-link footer-link-cta" data-i18n="footer.openApp">
-            Abrir App (velapulsia.onrender.com)
+            Entrar a la Web
           </a>
         </nav>
       </div>
@@ -3365,6 +3586,10 @@
           zoomAria: 'Ampliar captura del módulo actual',
           closeLegalAria: 'Cerrar aviso legal',
           strings: {
+            'banner.eyebrow': 'PLATAFORMA INDEPENDIENTE DE ANÁLISIS BURSÁTIL',
+            'banner.tagline': 'Acciones · ETFs · Bonos y Tesoro · Calendario Macro · IA',
+            'banner.badge': 'VELAPULSIA · Terminal Web',
+            'banner.local': 'Privacidad 100 % local · ES / EN / FR',
             'banner.hide': 'Ocultar banner',
             'banner.show': 'Banner',
             'nav.features': 'Características',
@@ -3372,18 +3597,18 @@
             'nav.quickstart': 'Guía Rápida',
             'nav.whatsnew': 'Novedades',
             'nav.legal': 'Aviso Legal',
-            'nav.openApp': 'Abrir App',
+            'nav.openApp': 'Entrar a la Web',
             'nav.support': 'Apoya este proyecto',
             'nav.langLabel': 'Idioma',
-            'nav.openAppMobile': 'Abrir App en velapulsia.onrender.com',
+            'nav.openAppMobile': 'Entrar a la Web',
             'hero.kicker': 'Terminal financiero independiente · ES / EN / FR',
             'hero.title': 'Análisis técnico bursátil con inteligencia artificial y privacidad total',
             'hero.subtitle': 'Analiza acciones, ETFs, fondos indexados, bonos del Tesoro, divisas y criptomonedas con gráficos interactivos de velas japonesas, mapas de calor y evaluación asistida por IA conectando tu propia clave API sin intermediarios.',
-            'hero.ctaPrimary': 'Lanzar VelaPulsia',
+            'hero.ctaPrimary': 'Iniciar análisis en el navegador',
             'hero.ctaSecondary': 'Ver cómo funciona',
-            'hero.meta1': 'Sin registro obligatorio',
-            'hero.meta2': 'Claves y carteras en localStorage',
-            'hero.meta3': '6 proveedores de IA + Ollama local',
+            'hero.trustBar': 'Funciona 100 % en tu navegador · Sin descargas ni instalación · Sin claves bancarias ni registro obligatorio',
+            'hero.terminalAddress': 'VELAPULSIA · Terminal Web',
+            'hero.openFullChart': 'Abrir gráfico completo',
             'hero.timeframe': 'Velas 1D · ATR(14)',
             'hero.chartHint': 'Pasa el cursor sobre las velas',
             'hero.metricTrend': 'Tendencia SMA20/50',
@@ -3419,9 +3644,9 @@
             'features.r1Act': 'Notificación inmediata + cálculo de riesgo ATR',
             'features.r2Cond': 'SI Cierre 1D > Pivote Y SMA20',
             'features.r2Act': 'Aviso de confirmación de tendencia + TP1 / TP2',
-            'privacy.eyebrow': 'Arquitectura de privacidad local',
-            'privacy.title': 'Privacidad 100 % local: tus claves y tus carteras nunca salen de tu navegador',
-            'privacy.lead': 'VELAPULSIA está diseñada desde cero para operar sin almacenar datos personales, credenciales ni posiciones financieras en servidores externos.',
+            'privacy.eyebrow': 'Transparencia técnica y privacidad',
+            'privacy.title': '¿Por qué es seguro usar VELAPULSIA?',
+            'privacy.lead': 'VELAPULSIA funciona íntegramente en tu navegador con arquitectura 100 % local: sin descargas, sin credenciales bancarias y sin almacenar tus datos personales en servidores externos.',
             'privacy.diagTitle': 'Flujo real de tus datos en VELAPULSIA',
             'privacy.n1Title': 'Tu navegador (localStorage)',
             'privacy.n1State': 'Solo local',
@@ -3441,15 +3666,15 @@
             'quickstart.s3Title': 'Añade tus activos y analiza',
             'quickstart.s3Desc': 'Agrega tus acciones, ETFs, bonos o criptomonedas favoritas, explora el gráfico de velas y ejecuta análisis técnicos y cálculos de riesgo asistidos.',
             'quickstart.ctaNote': '¿Quieres probar primero sin configurar ninguna clave? VELAPULSIA incluye acceso web gratuito con gráficos en tiempo real, mapas de calor, calendario macro y cuota básica diaria de IA.',
-            'quickstart.ctaBtn': 'Abrir VELAPULSIA ahora',
+            'quickstart.ctaBtn': 'Iniciar análisis en el navegador',
             'whatsnew.eyebrow': 'Novedades · v0.9.0-beta',
             'whatsnew.title': 'Explora los módulos reales de la plataforma',
             'whatsnew.lead': 'Recorre las pantallas principales de VELAPULSIA v0.9.0-beta: desde cotizaciones en vivo y gráficos de velas hasta calendario macroeconómico, análisis de deuda soberana y calculadora de riesgo por ATR.',
             'whatsnew.zoomBtn': 'Ampliar vista',
             'whatsnew.tourPlay': '▶ Tour',
             'whatsnew.tourPause': '❚❚ Pausar',
-            'whatsnew.fallbackNote': 'Abre la aplicación en vivo en velapulsia.onrender.com para explorar este módulo con datos actualizados.',
-            'whatsnew.tryModule': 'Probar este módulo en la app',
+            'whatsnew.fallbackNote': 'Abre VELAPULSIA · Terminal Web en tu navegador para explorar este módulo con datos actualizados.',
+            'whatsnew.tryModule': 'Probar este módulo en el navegador',
             'whatsnew.galleryTitle': 'Galería completa de la aplicación (13 pantallas reales)',
             'whatsnew.galleryHint': 'Haz clic en cualquier captura para inspeccionarla o ampliarla',
             'whatsnew.ch1Title': 'Calendario Macro y Deuda Soberana',
@@ -3481,7 +3706,7 @@
             'legal.c6Desc': '© 2026 VELAPULSIA by Sergio · Ingeniería de software financiero independiente. Al acceder, instalar o usar VELAPULSIA aceptas íntegramente el aviso legal y asumes la responsabilidad exclusiva sobre tus decisiones financieras.',
             'legal.openModalBtn': 'Leer aviso legal completo',
             'footer.brandDesc': 'VELAPULSIA — Plataforma independiente de análisis bursátil',
-            'footer.openApp': 'Abrir App (velapulsia.onrender.com)',
+            'footer.openApp': 'Entrar a la Web',
             'footer.legalBtn': 'Descargo de responsabilidad y aviso legal',
             'footer.copy': '© 2026 VELAPULSIA by Sergio · Ingeniería de software financiero independiente · Todos los derechos reservados · Privacidad 100 % local · Español / English / Français',
             'lightbox.prev': '← Anterior',
@@ -3493,10 +3718,10 @@
             'legalModal.closeBtn': 'Cerrar documento'
           },
           html: {
-            'privacy.p1': '<strong>Almacenamiento exclusivo en localStorage:</strong> tu clave API de IA, tus listas de seguimiento, carteras y reglas condicionales permanecen únicamente en tu propio navegador.',
-            'privacy.p2': '<strong>Sin contraseñas de bróker:</strong> en el módulo Mi Bróker puedes pegar capturas de pantalla para valorar tus fondos y acciones; la imagen se procesa al instante y se descarta sin bases de datos remotas.',
-            'privacy.p3': '<strong>Compatible con modelos 100 % offline vía Ollama:</strong> ejecuta el análisis técnico asistido directamente en tu equipo si deseas aislamiento total.',
-            'quickstart.s1Desc': 'Entra directamente en <span class="step-code">velapulsia.onrender.com</span> desde cualquier navegador moderno, sin registros previos ni instalaciones.',
+            'privacy.p1': '<strong>Ejecución en navegador:</strong> No descarga ningún programa en tu PC o móvil.',
+            'privacy.p2': '<strong>Sin conexión bancaria:</strong> Nunca pide usuarios ni contraseñas de tu banco o bróker.',
+            'privacy.p3': '<strong>Datos locales:</strong> Tus listas y configuraciones se guardan únicamente en la memoria local de tu propio navegador.',
+            'quickstart.s1Desc': 'Entra directamente en <span class="step-code">VELAPULSIA · Terminal Web</span> desde cualquier navegador moderno, sin registros previos ni instalaciones.',
             'quickstart.s2Desc': 'Pulsa el botón <span class="step-code">Clave IA</span> en la barra superior para pegar tu clave de OpenAI, Anthropic, Groq, DeepSeek, OpenRouter o conectar tu instancia local de Ollama.',
             'legal.warnBody': '<strong>NO ES RECOMENDACIÓN:</strong> Indicadores como «Compra fuerte», «Venta fuerte» o «Vende ahora» no son recomendaciones de inversión; se basan únicamente en métricas matemáticas de diferentes patrones técnicos. Esta aplicación tiene fines exclusivamente informativos y educativos. Su creador <strong>no es una Empresa de Servicios de Inversión (ESI)</strong> y <strong>no está registrado ni supervisado por la CNMV</strong> ni por ningún otro organismo regulador. Invertir en los mercados financieros conlleva <strong>riesgo de pérdida total del capital</strong>.',
             'legal.c4Desc': 'VELAPULSIA no almacena datos personales, claves API ni capturas de tu bróker en servidores propios; tus ajustes residen en el almacenamiento local (<span class="tabular">localStorage</span>) del navegador. Al conectar proveedores externos de IA o correo, aplican sus políticas.',
@@ -3761,6 +3986,10 @@
           zoomAria: 'Enlarge current module screenshot',
           closeLegalAria: 'Close legal disclaimer',
           strings: {
+            'banner.eyebrow': 'INDEPENDENT STOCK MARKET ANALYSIS PLATFORM',
+            'banner.tagline': 'Stocks · ETFs · Treasury Bonds · Macro Calendar · AI',
+            'banner.badge': 'VELAPULSIA · Web Terminal',
+            'banner.local': '100% local privacy · ES / EN / FR',
             'banner.hide': 'Hide banner',
             'banner.show': 'Banner',
             'nav.features': 'Features',
@@ -3768,18 +3997,18 @@
             'nav.quickstart': 'Quick Start',
             'nav.whatsnew': "What's New",
             'nav.legal': 'Legal Notice',
-            'nav.openApp': 'Open App',
+            'nav.openApp': 'Enter Web Terminal',
             'nav.support': 'Support this project',
             'nav.langLabel': 'Language',
-            'nav.openAppMobile': 'Open App at velapulsia.onrender.com',
+            'nav.openAppMobile': 'Enter Web Terminal',
             'hero.kicker': 'Independent financial terminal · ES / EN / FR',
             'hero.title': 'Technical stock market analysis with AI and complete local privacy',
             'hero.subtitle': 'Analyze stocks, ETFs, index funds, Treasury bonds, forex, and cryptocurrencies with interactive candlestick charts, sector heatmaps, and AI-assisted insights using your own API key with no middlemen.',
-            'hero.ctaPrimary': 'Launch VelaPulsia',
+            'hero.ctaPrimary': 'Start analysis in browser',
             'hero.ctaSecondary': 'See how it works',
-            'hero.meta1': 'No sign-up required',
-            'hero.meta2': 'Keys & portfolios in localStorage',
-            'hero.meta3': '6 AI providers + local Ollama',
+            'hero.trustBar': 'Runs 100% in your browser · No downloads or install · No bank logins or mandatory sign-up',
+            'hero.terminalAddress': 'VELAPULSIA · Web Terminal',
+            'hero.openFullChart': 'Open full chart',
             'hero.timeframe': '1D Candles · ATR(14)',
             'hero.chartHint': 'Hover candlesticks for OHLC',
             'hero.metricTrend': 'SMA20/50 Trend',
@@ -3815,9 +4044,9 @@
             'features.r1Act': 'Instant notification + ATR risk sizing',
             'features.r2Cond': 'IF 1D Close > Pivot AND SMA20',
             'features.r2Act': 'Trend confirmation alert + TP1 / TP2',
-            'privacy.eyebrow': 'Local-first privacy architecture',
-            'privacy.title': '100% local privacy: your keys and portfolios never leave your browser',
-            'privacy.lead': 'VELAPULSIA is engineered from the ground up to run without storing personal data, API credentials, or financial holdings on external servers.',
+            'privacy.eyebrow': 'Technical transparency & privacy',
+            'privacy.title': 'Why is VELAPULSIA safe to use?',
+            'privacy.lead': 'VELAPULSIA runs entirely inside your browser with a 100% local architecture: no downloads, no banking credentials, and zero personal data stored on external servers.',
             'privacy.diagTitle': 'Actual data flow in VELAPULSIA',
             'privacy.n1Title': 'Your browser (localStorage)',
             'privacy.n1State': 'Local only',
@@ -3837,15 +4066,15 @@
             'quickstart.s3Title': 'Add your assets and analyze',
             'quickstart.s3Desc': 'Add your favorite stocks, ETFs, bonds, or cryptocurrencies, inspect the candlestick chart, and run AI-assisted technical analysis and risk calculations.',
             'quickstart.ctaNote': 'Want to try it first without setting up a key? VELAPULSIA includes free web access with real-time charts, heatmaps, macro calendar, and a basic daily AI quota.',
-            'quickstart.ctaBtn': 'Open VELAPULSIA now',
+            'quickstart.ctaBtn': 'Start analysis in browser',
             'whatsnew.eyebrow': "What's New · v0.9.0-beta",
             'whatsnew.title': 'Explore the real platform modules',
             'whatsnew.lead': 'Browse the main screens of VELAPULSIA v0.9.0-beta: from live market quotes and candlestick charts to the global macro calendar, sovereign debt monitor, and ATR risk calculator.',
             'whatsnew.zoomBtn': 'Expand view',
             'whatsnew.tourPlay': '▶ Tour',
             'whatsnew.tourPause': '❚❚ Pause',
-            'whatsnew.fallbackNote': 'Open the live app at velapulsia.onrender.com to explore this module with updated market data.',
-            'whatsnew.tryModule': 'Try this module in the app',
+            'whatsnew.fallbackNote': 'Open VELAPULSIA · Web Terminal in your browser to explore this module with updated market data.',
+            'whatsnew.tryModule': 'Try this module in browser',
             'whatsnew.galleryTitle': 'Complete application gallery (13 real screenshots)',
             'whatsnew.galleryHint': 'Click any screenshot to inspect or enlarge it',
             'whatsnew.ch1Title': 'Macro Calendar & Sovereign Debt',
@@ -3877,7 +4106,7 @@
             'legal.c6Desc': '© 2026 VELAPULSIA by Sergio · Independent financial software engineering. By accessing, installing, or using VELAPULSIA you accept the full legal notice and assume sole responsibility for your financial decisions.',
             'legal.openModalBtn': 'Read full legal disclaimer',
             'footer.brandDesc': 'VELAPULSIA — Independent stock market analysis platform',
-            'footer.openApp': 'Open App (velapulsia.onrender.com)',
+            'footer.openApp': 'Enter Web Terminal',
             'footer.legalBtn': 'Disclaimer and legal notice',
             'footer.copy': '© 2026 VELAPULSIA by Sergio · Independent financial software engineering · All rights reserved · 100% local privacy · Español / English / Français',
             'lightbox.prev': '← Previous',
@@ -3889,10 +4118,10 @@
             'legalModal.closeBtn': 'Close document'
           },
           html: {
-            'privacy.p1': '<strong>Stored exclusively in localStorage:</strong> your AI API key, watchlists, portfolios, and conditional rules remain solely inside your own browser.',
-            'privacy.p2': '<strong>No broker passwords needed:</strong> in the My Broker module you can paste screenshots to value your funds and stocks; each image is processed instantly and discarded with no remote database.',
-            'privacy.p3': '<strong>100% offline model support via Ollama:</strong> run AI-assisted technical analysis directly on your own machine for complete isolation.',
-            'quickstart.s1Desc': 'Go straight to <span class="step-code">velapulsia.onrender.com</span> from any modern browser — no registration or installation required.',
+            'privacy.p1': '<strong>Runs in your browser:</strong> Never downloads or installs any software on your PC or phone.',
+            'privacy.p2': '<strong>No bank connection:</strong> Never asks for your bank or broker usernames or passwords.',
+            'privacy.p3': "<strong>Local data only:</strong> Your watchlists and settings are stored exclusively in your browser's local memory.",
+            'quickstart.s1Desc': 'Go straight to <span class="step-code">VELAPULSIA · Web Terminal</span> from any modern browser — no registration or installation required.',
             'quickstart.s2Desc': 'Click the <span class="step-code">AI Key</span> button in the top bar to paste your OpenAI, Anthropic, Groq, DeepSeek, or OpenRouter key, or connect your local Ollama instance.',
             'legal.warnBody': '<strong>NOT A RECOMMENDATION:</strong> Labels such as "Strong Buy", "Strong Sell", or "Sell Now" are not investment recommendations; they are based strictly on mathematical metrics of technical chart patterns. This application is for informational and educational purposes only. Its creator is <strong>not an Investment Services Firm</strong> and is <strong>not registered or supervised by the CNMV</strong> or any other financial regulator. Investing in financial markets involves the <strong>risk of total loss of capital</strong>.',
             'legal.c4Desc': 'VELAPULSIA does not store personal data, API keys, or broker screenshots on its own servers; your settings remain in your browser\'s local storage (<span class="tabular">localStorage</span>). External AI or email providers apply their own privacy policies.',
@@ -4157,6 +4386,10 @@
           zoomAria: 'Agrandir la capture du module actuel',
           closeLegalAria: 'Fermer les mentions légales',
           strings: {
+            'banner.eyebrow': "PLATEFORME INDÉPENDANTE D'ANALYSE BOURSIÈRE",
+            'banner.tagline': 'Actions · ETF · Obligations · Calendrier Macro · IA',
+            'banner.badge': 'VELAPULSIA · Terminal Web',
+            'banner.local': 'Confidentialité 100 % locale · ES / EN / FR',
             'banner.hide': 'Masquer la bannière',
             'banner.show': 'Bannière',
             'nav.features': 'Fonctionnalités',
@@ -4164,18 +4397,18 @@
             'nav.quickstart': 'Guide Rapide',
             'nav.whatsnew': 'Nouveautés',
             'nav.legal': 'Mentions Légales',
-            'nav.openApp': "Ouvrir l'App",
+            'nav.openApp': 'Accéder au Web',
             'nav.support': 'Soutenir ce projet',
             'nav.langLabel': 'Langue',
-            'nav.openAppMobile': "Ouvrir l'App sur velapulsia.onrender.com",
+            'nav.openAppMobile': 'Accéder au Web',
             'hero.kicker': 'Terminal financier indépendant · ES / EN / FR',
             'hero.title': 'Analyse technique boursière avec intelligence artificielle et confidentialité totale',
             'hero.subtitle': 'Analysez actions, ETF, fonds indiciels, obligations du Trésor, devises et cryptomonnaies avec des graphiques en chandeliers japonais interactifs, cartes de chaleur et analyses IA via votre propre clé API sans intermédiaires.',
-            'hero.ctaPrimary': 'Lancer VelaPulsia',
+            'hero.ctaPrimary': "Lancer l'analyse dans le navigateur",
             'hero.ctaSecondary': 'Voir comment ça marche',
-            'hero.meta1': 'Sans inscription obligatoire',
-            'hero.meta2': 'Clés et portefeuilles dans localStorage',
-            'hero.meta3': '6 fournisseurs IA + Ollama local',
+            'hero.trustBar': 'Fonctionne 100 % dans votre navigateur · Sans téléchargement ni installation · Sans identifiants bancaires ni inscription',
+            'hero.terminalAddress': 'VELAPULSIA · Terminal Web',
+            'hero.openFullChart': 'Ouvrir le graphique complet',
             'hero.timeframe': 'Bougies 1J · ATR(14)',
             'hero.chartHint': 'Survolez les bougies (OHLC)',
             'hero.metricTrend': 'Tendance SMA20/50',
@@ -4211,9 +4444,9 @@
             'features.r1Act': 'Notification immédiate + calcul du risque ATR',
             'features.r2Cond': 'SI Clôture 1J > Pivot ET SMA20',
             'features.r2Act': 'Alerte de confirmation de tendance + TP1 / TP2',
-            'privacy.eyebrow': 'Architecture de confidentialité locale',
-            'privacy.title': 'Confidentialité 100 % locale : vos clés et portefeuilles ne quittent jamais votre navigateur',
-            'privacy.lead': 'VELAPULSIA est conçue dès le départ pour fonctionner sans stocker de données personnelles, identifiants ni positions financières sur des serveurs externes.',
+            'privacy.eyebrow': 'Transparence technique et confidentialité',
+            'privacy.title': 'Pourquoi utiliser VELAPULSIA en toute sécurité ?',
+            'privacy.lead': 'VELAPULSIA fonctionne entièrement dans votre navigateur avec une architecture 100 % locale : sans téléchargement, sans identifiants bancaires et sans stockage de vos données personnelles sur des serveurs externes.',
             'privacy.diagTitle': 'Flux réel de vos données dans VELAPULSIA',
             'privacy.n1Title': 'Votre navigateur (localStorage)',
             'privacy.n1State': 'Local uniquement',
@@ -4233,15 +4466,15 @@
             'quickstart.s3Title': 'Ajoutez vos actifs et analysez',
             'quickstart.s3Desc': 'Ajoutez vos actions, ETF, obligations ou cryptomonnaies préférés, explorez le graphique en chandeliers et lancez vos analyses techniques et calculs de risque assistés.',
             'quickstart.ctaNote': "Vous souhaitez essayer d'abord sans configurer de clé ? VELAPULSIA inclut un accès web gratuit avec graphiques en temps réel, cartes de chaleur, calendrier macro et un quota IA quotidien de base.",
-            'quickstart.ctaBtn': 'Ouvrir VELAPULSIA maintenant',
+            'quickstart.ctaBtn': "Lancer l'analyse dans le navigateur",
             'whatsnew.eyebrow': 'Nouveautés · v0.9.0-beta',
             'whatsnew.title': 'Explorez les vrais modules de la plateforme',
             'whatsnew.lead': "Parcourez les écrans principaux de VELAPULSIA v0.9.0-beta : des cotations en direct et chandeliers japonais jusqu'au calendrier macroéconomique, suivi de la dette souveraine et calculateur de risque ATR.",
             'whatsnew.zoomBtn': 'Agrandir la vue',
             'whatsnew.tourPlay': '▶ Visite',
             'whatsnew.tourPause': '❚❚ Pause',
-            'whatsnew.fallbackNote': "Ouvrez l'application en direct sur velapulsia.onrender.com pour explorer ce module avec des données actualisées.",
-            'whatsnew.tryModule': "Essayer ce module dans l'app",
+            'whatsnew.fallbackNote': 'Ouvrez VELAPULSIA · Terminal Web dans votre navigateur pour explorer ce module avec des données actualisées.',
+            'whatsnew.tryModule': 'Essayer ce module dans le navigateur',
             'whatsnew.galleryTitle': "Galerie complète de l'application (13 écrans réels)",
             'whatsnew.galleryHint': "Cliquez sur n'importe quelle capture pour l'inspecter ou l'agrandir",
             'whatsnew.ch1Title': 'Calendrier Macro et Dette Souveraine',
@@ -4273,7 +4506,7 @@
             'legal.c6Desc': "© 2026 VELAPULSIA by Sergio · Ingénierie logicielle financière indépendante. En accédant à VELAPULSIA ou en l'utilisant, vous acceptez intégralement les mentions légales et assumez l'entière responsabilité de vos décisions financières.",
             'legal.openModalBtn': 'Lire les mentions légales complètes',
             'footer.brandDesc': "VELAPULSIA — Plateforme indépendante d'analyse boursière",
-            'footer.openApp': "Ouvrir l'App (velapulsia.onrender.com)",
+            'footer.openApp': 'Accéder au Web',
             'footer.legalBtn': 'Clause de non-responsabilité et mentions légales',
             'footer.copy': '© 2026 VELAPULSIA by Sergio · Ingénierie logicielle financière indépendante · Tous droits réservés · Confidentialité 100 % locale · Español / English / Français',
             'lightbox.prev': '← Précédent',
@@ -4285,10 +4518,10 @@
             'legalModal.closeBtn': 'Fermer le document'
           },
           html: {
-            'privacy.p1': '<strong>Stockage exclusif dans localStorage :</strong> votre clé API IA, vos listes de suivi, portefeuilles et règles conditionnelles restent uniquement dans votre navigateur.',
-            'privacy.p2': "<strong>Aucun mot de passe de courtier :</strong> dans le module Mon Courtier, collez vos captures d'écran pour évaluer vos fonds et actions ; l'image est traitée instantanément puis supprimée sans base distante.",
-            'privacy.p3': "<strong>Compatible avec les modèles 100 % hors ligne via Ollama :</strong> exécutez l'analyse technique assistée directement sur votre machine pour un isolement complet.",
-            'quickstart.s1Desc': 'Rendez-vous directement sur <span class="step-code">velapulsia.onrender.com</span> depuis tout navigateur moderne, sans inscription ni installation.',
+            'privacy.p1': "<strong>Exécution dans le navigateur :</strong> Aucun programme n'est téléchargé sur votre PC ou mobile.",
+            'privacy.p2': '<strong>Sans connexion bancaire :</strong> Ne demande jamais les identifiants ou mots de passe de votre banque ou courtier.',
+            'privacy.p3': '<strong>Données locales :</strong> Vos listes et réglages sont enregistrés uniquement dans la mémoire locale de votre propre navigateur.',
+            'quickstart.s1Desc': 'Rendez-vous directement sur <span class="step-code">VELAPULSIA · Terminal Web</span> depuis tout navigateur moderne, sans inscription ni installation.',
             'quickstart.s2Desc': 'Cliquez sur le bouton <span class="step-code">Clé IA</span> dans la barre supérieure pour coller votre clé OpenAI, Anthropic, Groq, DeepSeek, OpenRouter ou connecter votre instance locale Ollama.',
             'legal.warnBody': '<strong>CECI N’EST PAS UNE RECOMMANDATION :</strong> Les mentions telles que « Achat fort », « Vente forte » ou « Vendre maintenant » ne constituent pas des recommandations d’investissement ; elles reposent uniquement sur des métriques mathématiques de figures techniques. Cette application a un but exclusivement informatif et éducatif. Son créateur <strong>n’est pas une Entreprise de Services d’Investissement (ESI)</strong> et <strong>n’est ni enregistré ni supervisé par la CNMV</strong> ni par aucun autre régulateur. Investir sur les marchés financiers comporte un <strong>risque de perte totale du capital</strong>.',
             'legal.c4Desc': "VELAPULSIA ne stocke aucune donnée personnelle, clé API ou capture de courtier sur ses propres serveurs ; vos réglages restent dans le stockage local (<span class=\"tabular\">localStorage</span>) du navigateur. Les politiques des fournisseurs externes d'IA ou d'e-mail s'appliquent lors de leur utilisation.",
@@ -5056,12 +5289,24 @@
         });
       }
 
+      const ASSET_ROUTES = {
+        NVDA: 'https://velapulsia.onrender.com/activo/NVDA',
+        MSFT: 'https://velapulsia.onrender.com/activo/MSFT',
+        BTC: 'https://velapulsia.onrender.com/activo/BTC-USD',
+        TNX: 'https://velapulsia.onrender.com/activo/%5ETNX'
+      };
+
       const tickerTabs = document.querySelectorAll('.ticker-tab');
+      const heroFullChartBtn = document.getElementById('heroFullChartBtn');
+
       function selectHeroAsset(symbolKey, scrollToHero) {
         if (!ASSET_DATA[symbolKey]) return;
         tickerTabs.forEach(function (t) {
-          t.setAttribute('aria-selected', String(t.dataset.symbol === symbolKey));
+          t.setAttribute('aria-current', String(t.dataset.symbol === symbolKey));
         });
+        if (heroFullChartBtn && ASSET_ROUTES[symbolKey]) {
+          heroFullChartBtn.setAttribute('href', ASSET_ROUTES[symbolKey]);
+        }
         renderHeroChart(symbolKey);
         if (scrollToHero && window.scrollY > 180) {
           const heroEl = document.querySelector('.hero');
@@ -5076,6 +5321,12 @@
       }
 
       tickerTabs.forEach(function (tab) {
+        tab.addEventListener('mouseenter', function () {
+          selectHeroAsset(tab.dataset.symbol, false);
+        });
+        tab.addEventListener('focus', function () {
+          selectHeroAsset(tab.dataset.symbol, false);
+        });
         tab.addEventListener('click', function () {
           selectHeroAsset(tab.dataset.symbol, false);
         });
